@@ -1,0 +1,6 @@
+{
+  "name": "Titanic Survival ML Studio",
+  "description": "Interactive Machine Learning prediction web application for Titanic passenger survival using Random Forest classification, with complete Python and Streamlit source files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
